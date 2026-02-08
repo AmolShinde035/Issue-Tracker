@@ -4,7 +4,7 @@ import Image from 'next/image'
 export default function Home() {
   return (
     <main>
-      Hello, Welcome to Issue Traker.
+     <h1>Hello, Welcome to Issue Traker.</h1>
     </main>
   )
 }
